@@ -89,7 +89,7 @@ A través de una arquitectura robusta, el sistema utiliza un **ExecutorService**
 ## Instrucciones para clonar y ejecutar el proyecto
 1. Clonar el repositorio desde GitHub.
 ```bash
-Git clone [link]
+Git clone [https://github.com/monicafigueroaduoc/SpeedFastSemana4.git]
 ```
 2. Abre el proyecto en IntelliJ IDEA.
 3. Ejecutar la clase com.duoc.app.Main
